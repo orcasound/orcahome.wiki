@@ -6,6 +6,8 @@
 
 Here are some tips for developers working on orcahome on OSX.
 
+### Upgrade node before attempting install
+
 If upon `npm run dev` you get something like:
 
 ```
